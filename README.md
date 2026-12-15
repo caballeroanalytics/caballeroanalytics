@@ -1,37 +1,26 @@
 # Ernestina (Tina) Caballero
-### Workforce Data Analyst & Employer Strategist | Rio Grande Valley, TX
+### Implementation, Client Onboarding & Partner Operations | Rio Grande Valley, TX
 
-I sit at the intersection of workforce development and data analytics — building the employer intelligence systems, labor market dashboards, and AI-integrated workflows that help institutions make better decisions about talent pipelines.
+I build the systems that connect people to work: employer partnerships, training programs, and the recruiting and onboarding processes behind them. Most of what I build starts as a fix for a process that wasn't working.
 
----
+## What I Do
+- **Partner operations:** Managed employer partnerships across 19 technical programs and grew the partner portfolio 30%.
+- **Implementation and onboarding:** Designed ticketing workflows and registration systems, then trained the people who use them.
+- **Recruiting operations:** Ran full-cycle hiring in Workday, including workflows, offer letters, and hiring metrics.
+- **Training and curriculum:** Wrote leader training and program curriculum used across the U.S. and Mexico.
 
-## What I Work With
+## Tools
+Workday · Salesforce · Jira · Power BI · Excel (Power Query, pivot tables) · Python · Google Workspace · Asana · Smartsheet
 
-- **Data & BI:** Power BI · DAX · Python · Pandas · Matplotlib · Excel
-- **Labor Market Intelligence:** BLS · O*NET · TWC/LMCI · Texas Career Check
-- **AI & Automation:** Python Automation · Gmail API · LLM Applications
-- **Platforms:** Salesforce · Google Workspace · Asana · Leadr
-
----
-
-## Current Projects
-
-- RGV Workforce Intelligence Dashboard — Power BI · BLS · O*NET · TWC data
-- Employer Engagement Analytics System — Google Sheets → Power BI pipeline
-- Gmail Outreach Automation Agent — Python · Gmail API
-- AI Workforce Impact Analysis — Employer survey data · Python
-
----
+## Builds
+- [Gmail Outreach Automation](https://github.com/ErnestinaCaballero/gmail-outreach-automation): Python and Gmail API agent that logs employer outreach to Google Sheets and flags overdue follow-ups.
+- [Employer Outreach Tracker](https://github.com/ErnestinaCaballero/employer-outreach-tracker): Google Sheets, Python, and Power BI pipeline that tracks partner status and follow-up priority across programs.
 
 ## Education
-
-- MS Business Analytics & AI — UTRGV (Expected July 2026)
-- BA Sociology — UTRGV (2021)
-
----
+- MS Business Analytics & AI, UTRGV (in progress)
+- BA Sociology, UTRGV (2021)
 
 ## Connect
-
-- Portfolio: [caballeroanalytics.github.io](https://caballeroanalytics.github.io)
+- Portfolio: [caballeroanalytics.github.io](https://caballeroanalytics.github.io/)
 - LinkedIn: [linkedin.com/in/tcaballero-83](https://www.linkedin.com/in/tcaballero-83/)
 - Email: tinacaballero83@gmail.com
