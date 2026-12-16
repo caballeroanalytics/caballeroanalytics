@@ -15,6 +15,7 @@ Workday · Salesforce · Jira · Power BI · Excel (Power Query, pivot tables) �
 ## Builds
 - [Gmail Outreach Automation](https://github.com/caballeroanalytics/gmail-outreach-automation): Python and Gmail API agent that logs employer outreach to Google Sheets and flags overdue follow-ups.
 - [Employer Outreach Tracker](https://github.com/caballeroanalytics/employer-outreach-tracker): Google Sheets, Python, and Power BI pipeline that tracks partner status and follow-up priority across programs.
+- [RGV Labor Market Analysis](https://github.com/caballeroanalytics/rgv-labor-market-analysis): Python and BLS QCEW analysis showing 75% of Rio Grande Valley private-sector jobs sit in industries averaging under $45K.
 
 ## Education
 - MS Business Analytics & AI, UTRGV (in progress)
